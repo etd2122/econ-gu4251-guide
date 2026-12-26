@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flashcards | ECON GU4251</title>
+<meta name="theme-color" content="#0f1115">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<style>:root{--accent:#4fd1c5}</style>
+<script>window.MathJax={svg:{fontCache:'global'},options:{enableMenu:false}}</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><span>ECON GU4251</span></a><nav aria-label="Main"><a href="index.html">Notes</a><a href="homework.html">Homework</a><a href="practice.html">Practice</a><a href="flashcards.html" aria-current=page>Flashcards</a><a href="sheet.html">Formulas</a><a href="exam.html">Exams</a></nav></div></header>
+<main class="wrap">
+<h1>Flashcards</h1>
+<p class="lede">Cards you mark as known leave the deck. Your progress is saved in this browser.</p>
+<div class="deck">
+<div class="row"><select id="topic" aria-label="Topic"><option value="">All topics</option><option value="market-power">Market power and monopoly</option><option value="oligopoly">Static oligopoly: Cournot and Bertrand</option><option value="collusion">Repeated games and collusion</option><option value="pricing">Pricing strategies</option><option value="entry-mergers">Entry, commitment and mergers</option><option value="vertical">Vertical integration and restraints</option><option value="innovation">Innovation and patents</option></select><label class="row" style="margin:0"><input type="checkbox" id="all"> Show known cards</label></div>
+<button id="card" type="button" aria-live="polite"></button>
+<div class="row" style="margin-top:16px"><button id="prev" type="button">Back</button><button id="next" type="button" class="main">Next</button><button id="know" type="button">I know this</button><button id="shuffle" type="button">Shuffle</button><span id="count"></span></div>
+</div>
+<script src="assets/cards.js"></script>
+</main>
+<footer><div class="wrap">Industrial Organization, Spring 2027. Personal study notes, not an official course page.</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
