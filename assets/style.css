@@ -1,9 +1,9 @@
 /* Shared study-site design. Change --accent to recolor a site. */
-:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--text:#e8eaf0;--soft:#c3c8d5;--muted:#969eb2;--accent:#7aa2ff;
-  --tint:color-mix(in srgb,var(--accent) 10%,var(--bg));--edge:color-mix(in srgb,var(--accent) 32%,var(--line));
-  --ease:cubic-bezier(.23,1,.32,1);color-scheme:dark;accent-color:var(--accent);scrollbar-color:#3a4152 var(--bg)}
+:root{--bg:#fff;--card:#f5f6f8;--line:#e0e3e9;--strong:#b9bfca;--text:#1a1e27;--soft:#3d4453;--muted:#5c6475;--accent:#2456b8;
+  --tint:color-mix(in srgb,var(--accent) 7%,var(--bg));--edge:color-mix(in srgb,var(--accent) 32%,var(--line));
+  --ease:cubic-bezier(.23,1,.32,1);color-scheme:light;accent-color:var(--accent);scrollbar-color:var(--strong) var(--bg)}
 *{box-sizing:border-box}
-::selection{background:color-mix(in srgb,var(--accent) 28%,transparent)}
+::selection{background:color-mix(in srgb,var(--accent) 20%,transparent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -28,7 +28,7 @@ main.wrap{padding-block:52px 80px}
 .read{max-width:70ch}
 .note{background:var(--tint);border:1px solid var(--edge);border-radius:12px;padding:16px 20px;margin:24px 0;max-width:74ch}
 .note p:last-child,.empty p:last-child{margin:0}
-.empty{border:1px dashed #3a4152;border-radius:12px;padding:22px 24px;margin:18px 0;max-width:74ch;color:var(--soft)}
+.empty{border:1px dashed var(--strong);border-radius:12px;padding:22px 24px;margin:18px 0;max-width:74ch;color:var(--soft)}
 .topics{list-style:none;padding:0;margin:14px 0 0;border-top:1px solid var(--line)}
 .topics a{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:4px 10px;align-items:baseline;padding:17px 8px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--text);transition:background-color .15s var(--ease)}
 .topics a:hover{background:var(--card)}
@@ -52,7 +52,7 @@ figure{margin:24px 0 28px}
 figure svg{display:block;width:100%;max-width:560px;height:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
 figcaption{font-size:14px;color:var(--muted);margin-top:9px;max-width:560px}
 svg text{fill:var(--soft);font:13px Inter,system-ui,sans-serif}
-.ax{stroke:#596176;stroke-width:1.3;fill:none}.l1{stroke:var(--accent);stroke-width:2.6;fill:none}.l2{stroke:#e8eaf0;stroke-width:2;fill:none;stroke-dasharray:6 5}.d1{fill:var(--accent)}.d2{fill:#e8eaf0}
+.ax{stroke:#7b8394;stroke-width:1.3;fill:none}.l1{stroke:var(--accent);stroke-width:2.6;fill:none}.l2{stroke:var(--text);stroke-width:2;fill:none;stroke-dasharray:6 5}.d1{fill:var(--accent)}.d2{fill:var(--text)}
 .pager{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);margin-top:48px;padding-top:20px;font-size:15px}
 .pager a:last-child{text-align:right;margin-left:auto}
 details{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:0 0 10px;max-width:78ch}
@@ -61,10 +61,10 @@ summary::-webkit-details-marker{display:none}
 summary .ic{flex:none;margin-top:.35em;color:var(--accent);transition:transform .16s var(--ease)}
 details[open] summary .ic{transform:rotate(180deg)}
 details .a{padding:0 18px 15px;color:var(--soft);overflow-x:auto}
-button,select{font:500 15px Inter,system-ui,sans-serif;color:var(--text);background:var(--card);border:1px solid #3a4152;border-radius:10px;min-height:44px;padding:0 16px;cursor:pointer;transition:transform .12s var(--ease),border-color .15s var(--ease)}
+button,select{font:500 15px Inter,system-ui,sans-serif;color:var(--text);background:var(--card);border:1px solid var(--strong);border-radius:10px;min-height:44px;padding:0 16px;cursor:pointer;transition:transform .12s var(--ease),border-color .15s var(--ease)}
 select{max-width:100%}
 button:hover,select:hover{border-color:var(--accent)}button:active{transform:scale(.97)}
-button.main{background:var(--accent);border-color:var(--accent);color:#0f1115;font-weight:600}
+button.main{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 16px}
 .deck{max-width:640px}
 #card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;width:100%;min-height:270px;padding:28px;border-radius:16px;font-size:22px;line-height:1.4;text-align:center;overflow-x:auto}
